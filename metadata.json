@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Music Player",
+  "description": "A premium AI-powered offline music player featuring AMOLED glassmorphism design, real-time visualizers, 10-band equalizer, offline file loading, and server-side AI insights, translation, and playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
